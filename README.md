@@ -191,10 +191,6 @@ SWITCH(
 # Data Visualization in Power BI
 Using Power BI, I created visuals to represent the segmentation distribution, trends, and insights across customer demographics, purchase habits, and regions.
 
-![image](https://github.com/user-attachments/assets/23e7c70e-d791-456a-9dfb-ae89b9b088d0)
-![image](https://github.com/user-attachments/assets/522b6da9-6ace-462b-a579-980ccc588f50)
-![image](https://github.com/user-attachments/assets/14fdfd6e-d123-4da0-af29-a30ec8c94812)
-
 
 
 # Insights and Recommendations
